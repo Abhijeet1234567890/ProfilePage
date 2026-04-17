@@ -1,0 +1,22 @@
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.custom-form {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+.custom-input {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.custom-btn {
+    margin-top: 10px;
+}
